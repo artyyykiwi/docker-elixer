@@ -2,7 +2,9 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
-## Unreleased
+## 0.1.0
+
+First release.
 
 - `DockerElixir.connect/1` finds the daemon through options, `DOCKER_*` variables, Docker contexts or the default
   socket, over unix sockets, TCP and TLS. It supports the API versions 1.44 to 1.57.

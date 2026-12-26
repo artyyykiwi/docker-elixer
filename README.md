@@ -23,12 +23,12 @@ images, follow logs and manage swarms from Elixir.
 
 ## Installation
 
-The package is not on Hex yet. Until then, install it from GitHub:
+Add `docker_elixir` to the dependencies in `mix.exs`:
 
 ```elixir
 def deps do
   [
-    {:docker_elixir, github: "artyyykiwi/docker-elixer"}
+    {:docker_elixir, "~> 0.1.0"}
   ]
 end
 ```
@@ -306,4 +306,4 @@ the `busybox:stable` image and keep it.
 
 ## License
 
-See [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).

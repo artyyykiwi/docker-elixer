@@ -104,7 +104,7 @@ defmodule DockerElixir.MixProject do
   defp package do
     [
       files: ~w(.formatter.exs CHANGELOG.md LICENSE README.md guides lib mix.exs),
-      licenses: ["Apache-2.0"],
+      licenses: ["MIT"],
       links: %{"Changelog" => "#{@source_url}/blob/main/CHANGELOG.md", "GitHub" => @source_url}
     ]
   end
